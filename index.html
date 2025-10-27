@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing-Page</title>
+    <link rel="icon" href="/images/logopestana.png" type="image/x-icon" />
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.theme.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">
+            <figure class="logo_img">
+                <img src="images/Llevatunegocio.webp" alt="Logo" />
+            </figure>
+        </a>
+        <script src="js/form.js" defer></script>
+    </header>
+    <!-- Fommulario y Presentancion -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-grid">
+                <!-- Contenido de presentación -->
+                <div class="hero-content" id="formulario-agendar">
+                    <h1 class="hero-title">Sistema de Planillas</h1>
+                    <p class="hero-description">
+                        El sistema de planillas de Buk te permite automatizar y minimizar errores del pago de
+                        remuneraciones de tu empresa como: haberes mensuales, gratificaciones, liquidación de
+                        beneficios sociales y CTS. Nuestro software de remuneraciones genera archivos que
+                        necesitas como PLAME y AFPnet.
+                    </p>
+                    <div class="hero-video">
+                        <video controls autoplay muted playsinline poster="video/video.mp4">
+                            <source src="video/video.mp4" type="video/mp4">
+                            Tu navegador no soporta el elemento de video.
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="hero-form-container">
+                    <div class="form-header">
+                        <h2 class="form-title">Agenda una llamada</h2>
+                        <p class="form-subtitle">
+                            Si quieres descubrir más de nuestras funcionalidades. Completa el formulario
+                        </p>
+                    </div>
+
+                    <form class="hero-form">
+                        <div class="form-row">
+                            <input type="text" name="nombre" placeholder="Tu Nombre*" class="form-input" required>
+                            <input type="text" name="apellido" placeholder="Tu Apellido*" class="form-input" required>
+                        </div>
+
+                        <div class="form-row">
+                            <input type="email" name="email" placeholder="Tu Email*" class="form-input" required>
+                            <div class="phone-input-wrapper">
+                                <input type="tel" name="telefono" id="mobile_code" placeholder="Teléfono*"
+                                    class="form-input phone-number" required>
+                            </div>
+                        </div>
+
+                        <select name="departamento" class="form-select" required>
+                            <option value="">Departamento Perú</option>
+                            <option value="lima">Lima</option>
+                            <option value="arequipa">Arequipa</option>
+                            <option value="cusco">Cusco</option>
+                        </select>
+
+                        <input type="text" name="empresa" placeholder="Empresa en la que trabajas*"
+                            class="form-input full-width" required />
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="privacy" required />
+                            <label for="privacy">
+                                He leído y acepto <a href="#">política de privacidad</a> y
+                                <a href="#">protección de datos</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="form-submit">Continuar</button>
+                    </form>
+                    <!-- Notificación de éxito/error -->
+                    <div class="contenedor-toast" id="contenedor-toast">
+                        <!-- <div class="toast exito" id="1">
+                            <div class="contenido">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm10.03 4.97a.75.75 0 0 1 .011 1.05l-3.992 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425a.75.75 0 0 1 1.08-.022z" />
+                                    </svg>
+                                </div>
+                                <div class="texto-notificacion"></div>
+                                <p class="titulo-notificacion">Extio!</p>
+                                <p class="descripcion-notificacion">Formulario Enviado Exitoso.</p>
+                            </div>
+                            <button class="btn-cerrar">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="toast error" id="2">
+                            <div class="contenido">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M11.46.146A.5.5 0 0 0 11.107 0H4.893a.5.5 0 0 0-.353.146L.146 4.54A.5.5 0 0 0 0 4.893v6.214a.5.5 0 0 0 .146.353l4.394 4.394a.5.5 0 0 0 .353.146h6.214a.5.5 0 0 0 .353-.146l4.394-4.394a.5.5 0 0 0 .146-.353V4.893a.5.5 0 0 0-.146-.353zM8 4c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 4.995A.905.905 0 0 1 8 4m.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                                    </svg>
+                                </div>
+                                <div class="texto-notificacion"></div>
+                                <p class="titulo-notificacion">Error!</p>
+                                <p class="descripcion-notificacion">Hubo un error al intentar procesar el formulario.</p>
+                            </div>
+                            <button class="btn-cerrar">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="toast warning" id="3">
+                            <div class="contenido">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5m.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                                    </svg>
+                                </div>
+                                <div class="texto-notificacion"></div>
+                                <p class="titulo-notificacion">Advertencia!</p>
+                                <p class="descripcion-notificacion">Es obligatorio llenar todas las casillas.</p>
+                            </div>
+                            <button class="btn-cerrar">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="toast info" id="4">
+                            <div class="contenido">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
+                                    </svg>
+                                </div>
+                                <div class="texto-notificacion"></div>
+                                <p class="titulo-notificacion">Info</p>
+                                <p class="descripcion-notificacion">Recuerde Llenar todas las casillas.</p>
+                            </div>
+                            <button class="btn-cerrar">
+                                <div class="icono">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                                        <path
+                                            d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </div> -->
+                    </div>
+                    <!-- Fin de Notificacion -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel de logos dentro de la sección -->
+    <section id="clientes">
+        <h2>Miles de usuarios conformes con nuestros sistemas</h2>
+        <div class="glide logo-carousel">
+            <div class="glide__track" data-glide-el="track">
+                <ul class="glide__slides">
+                    <li class="glide__slide"><img src="images/logo_1.png" alt="Logo 1"></li>
+                    <li class="glide__slide"><img src="images/logo_2.png" alt="Logo 2"></li>
+                    <li class="glide__slide"><img src="images/logo_3.png" alt="Logo 3"></li>
+                    <li class="glide__slide"><img src="images/logo_4.png" alt="Logo 4"></li>
+                    <li class="glide__slide"><img src="images/logo_5.png" alt="Logo 5"></li>
+                    <li class="glide__slide"><img src="images/logo_6.png" alt="Logo 6"></li>
+                    <li class="glide__slide"><img src="images/logo_7.png" alt="Logo 7"></li>
+                    <li class="glide__slide"><img src="images/logo_8.png" alt="Logo 8"></li>
+                    <li class="glide__slide"><img src="images/logo_9.png" alt="Logo 9"></li>
+                    <li class="glide__slide"><img src="images/logo_10.png" alt="Logo 10"></li>
+                    <li class="glide__slide"><img src="images/logo_11.png" alt="Logo 11"></li>
+                    <li class="glide__slide"><img src="images/logo_12.png" alt="Logo 12"></li>
+                    <li class="glide__slide"><img src="images/logo_13.png" alt="Logo 13"></li>
+                    <li class="glide__slide"><img src="images/logo_14.png" alt="Logo 14"></li>
+                    <li class="glide__slide"><img src="images/logo_15.png" alt="Logo 15"></li>
+                    <li class="glide__slide"><img src="images/logo_16.png" alt="Logo 16"></li>
+                    <li class="glide__slide"><img src="images/logo_17.png" alt="Logo 17"></li>
+                    <li class="glide__slide"><img src="images/logo_18.png" alt="Logo 18"></li>
+                    <li class="glide__slide"><img src="images/logo_19.png" alt="Logo 19"></li>
+                    <li class="glide__slide"><img src="images/logo_20.png" alt="Logo 20"></li>
+                    <li class="glide__slide"><img src="images/logo_21.png" alt="Logo 21"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Módulos y Herramientas -->
+    <section class="modulos-herramientas">
+        <div class="modulos-container">
+            <h2 class="modulos-title">Módulos y Herramientas</h2>
+
+            <div class="modulos-grid">
+                <!-- Módulo 1 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Compras</h3>
+                    <p class="modulo-descripcion">Gestiona órdenes de compra, controla proveedores y lleva un registro
+                        detallado de tus adquisiciones con trazabilidad completa.
+                    </p>
+                </div>
+
+                <!-- Módulo 2 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Ventas</h3>
+                    <p class="modulo-descripcion">Registra cotizaciones, pedidos y facturas con facilidad. Optimiza tus
+                        procesos comerciales y mejora la atención al cliente.
+                    </p>
+                </div>
+
+                <!-- Módulo 3 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Finanzas / Cajas</h3>
+                    <p class="modulo-descripcion">Administra ingresos, egresos, cuentas por cobrar y pagar. Mantén el
+                        control financiero con reportes claros y actualizados.
+                    </p>
+                </div>
+
+                <!-- Módulo 4 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <rect x="2" y="5" width="20" height="14" rx="2" />
+                            <line x1="2" y1="10" x2="22" y2="10" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Clientes</h3>
+                    <p class="modulo-descripcion">Centraliza la información de tus clientes, historial de compras y
+                        estados de cuenta. Fortalece tus relaciones comerciales con datos organizados.
+                    </p>
+                </div>
+
+                <!-- Módulo 5 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Logística</h3>
+                    <p class="modulo-descripcion">Supervisa entradas y salidas de productos, controla inventarios y
+                        gestiona movimientos internos de forma eficiente.
+                    </p>
+                </div>
+
+                <!-- Módulo 6 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Kardex</h3>
+                    <p class="modulo-descripcion">
+                        Lleva un control detallado de existencias por producto, almacén y fecha. Visualiza movimientos y
+                        costos en tiempo real.
+                    </p>
+                </div>
+
+                <!-- Módulo 7 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                            <rect x="8" y="2" width="8" height="4" rx="1" ry="1" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Guías de Remisión</h3>
+                    <p class="modulo-descripcion">Emite y gestiona guías electrónicas fácilmente, cumpliendo con la
+                        normativa SUNAT y garantizando la trazabilidad del transporte.
+                    </p>
+                </div>
+
+                <!-- Módulo 8 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="9" y1="15" x2="15" y2="15" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Comprobantes</h3>
+                    <p class="modulo-descripcion">Genera facturas, boletas y notas de crédito electrónicas desde el
+                        sistema, con conexión directa a SUNAT y envío automático a tus clientes.
+                    </p>
+                </div>
+
+                <!-- Módulo 9 -->
+                <div class="modulo-card">
+                    <div class="modulo-icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#3761ee" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                    </div>
+                    <h3 class="modulo-titulo">Reportes</h3>
+                    <p class="modulo-descripcion">Accede a reportes personalizados y dashboards interactivos. Analiza
+                        tus resultados y toma decisiones basadas en datos reales.</p>
+                </div>
+            </div>
+
+            <div class="modulos-cta" id="formulario-agendar">
+                <a href="#" class="btn-agendar">Agenda una Llamada</a>
+            </div>
+        </div>
+    </section>
+    <!-- Beneficios -->
+    <section class="beneficios-section">
+        <div class="beneficios-container">
+            <h2 class="beneficios-title">Beneficios</h2>
+
+            <div class="beneficios-grid">
+                <!-- Beneficio 1 -->
+                <div class="beneficio-card">
+                    <p class="beneficio-titulo">
+                        Control total de tu negocio en un sistema multiplataforma
+                    </p>
+                    <p class="beneficio-descripcion">
+                        Gestiona compras, ventas y finanzas desde un solo lugar. Ahorra tiempo y evita errores
+                    </p>
+                    <div class="beneficio-imagen">
+                        <img src="images/beneficio_1.webp" alt="Beneficio 1">
+                    </div>
+                    <div class="beneficio-numero">1</div>
+                </div>
+
+                <!-- Beneficio 2 -->
+                <div class="beneficio-card">
+                    <p class="beneficio-titulo">
+                        Mayor y mejor control de productos
+                    </p>
+                    <p class="beneficio-descripcion">
+                        Sigue cada movimiento con Kardex y Logística. Sin pérdidas, sin exceso de stock.
+                    </p>
+                    <div class="beneficio-imagen">
+                        <img src="images/beneficio_2.webp" alt="Beneficio 2">
+                    </div>
+                    <div class="beneficio-numero">2</div>
+                </div>
+
+                <!-- Beneficio 3 -->
+                <div class="beneficio-card">
+                    <p class="beneficio-titulo">
+                        Facturación Electrónica Fácil, Rápida y Segura
+                    </p>
+                    <p class="beneficio-descripcion">
+                        Emite comprobantes electrónicos al instante y cumple con SUNAT sin complicaciones.
+                    </p>
+                    <div class="beneficio-imagen">
+                        <img src="images/beneficio_3.webp" alt="Beneficio 3">
+                    </div>
+                    <div class="beneficio-numero">3</div>
+                </div>
+
+                <!-- Beneficio 4 -->
+                <div class="beneficio-card">
+                    <p class="beneficio-titulo">
+                        Reportes y Finanzas en segundos
+                    </p>
+                    <p class="beneficio-descripcion">
+                        Obtén datos claros y en tiempo real para tomar mejores decisiones.
+                    </p>
+                    <div class="beneficio-imagen">
+                        <img src="images/beneficio_4.webp" alt="Beneficio 4">
+                    </div>
+                    <div class="beneficio-numero">4</div>
+                </div>
+            </div>
+            <div class="modulos-cta" id="formulario-agendar">
+                <a href="#" class="btn-agendar">Agenda una Llamada</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="reviews-section">
+        <div class="reviews-container">
+            <h2 class="reviews-title">Nuestros usuarios en Innova Sistemas:</h2>
+
+            <div class="splide" id="reviews-splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <!-- Reseña 1 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Gerente General">
+                                </div>
+                                <p class="review-author">Gerente General</p>
+                                <p class="review-company">Transportes Andina SAC</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Desde que implementamos el sistema de control interno con facturación electrónica,
+                                    logramos reducir los errores administrativos y tener reportes en tiempo real. Ahora
+                                    todo está bajo control."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 2 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Jefa de Administración">
+                                </div>
+                                <p class="review-author">Jefa de Administración</p>
+                                <p class="review-company">AgroInversiones del Sur</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Antes perdíamos horas en cuadrar información contable. Con el nuevo sistema, todo
+                                    está automatizado y la facturación es instantánea. Un gran avance para nuestro
+                                    equipo."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 3 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Contador General">
+                                </div>
+                                <p class="review-author">Contador General</p>
+                                <p class="review-company">Multiservicios Cardenas EIRL</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "La integración con SUNAT fue inmediata y sin complicaciones. Nuestro proceso de
+                                    facturación ahora es más rápido y seguro."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 4 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Administrador">
+                                </div>
+                                <p class="review-author">Administrador</p>
+                                <p class="review-company">Logística Sur Perú SAC</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Nos ayudó a tener trazabilidad completa de cada movimiento interno. Sabemos
+                                    exactamente quién hace qué y cuándo. La transparencia mejoró notablemente."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 5 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Gerente de Operaciones">
+                                </div>
+                                <p class="review-author">Gerente de Operaciones</p>
+                                <p class="review-company">FerreMax Perú</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Excelente herramienta. Pudimos centralizar inventarios, ventas y facturación en un
+                                    solo sistema. Es clave para nuestra toma de decisiones."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 6 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Coordinadora Administrativa">
+                                </div>
+                                <p class="review-author">Coordinadora Administrativa</p>
+                                <p class="review-company">Inversiones Torres SAC</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "El soporte técnico es rápido y eficiente. Nos acompañaron en cada paso de la
+                                    implementación, y hoy el sistema es parte esencial de nuestra gestión diaria."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 7 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Jefe de Ventas">
+                                </div>
+                                <p class="review-author">Jefe de Ventas</p>
+                                <p class="review-company">Alimentos del Valle SRL</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Con la facturación electrónica integrada, reducimos los tiempos de emisión y
+                                    mejoramos el flujo de caja. Los clientes valoran la rapidez y formalidad."
+                                </p>
+                            </div>
+                        </li>
+
+                        <!-- Reseña 8 -->
+                        <li class="splide__slide">
+                            <div class="review-slide">
+                                <div class="review-avatar">
+                                    <img src="images/usuario.png" alt="Director Financiero">
+                                </div>
+                                <p class="review-author">Director Financiero</p>
+                                <p class="review-company">ConstruPerú SAC</p>
+                                <div class="review-stars">
+                                    <img src="images/estrellas-naranja.svg" alt="5 estrellas">
+                                </div>
+                                <p class="review-text">
+                                    "Ahora tenemos indicadores en tiempo real sobre ventas, gastos y desempeño del
+                                    equipo. La información está a un clic, y eso marca la diferencia."
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Flechas de navegación -->
+                <div class="splide__arrows">
+                    <button class="splide__arrow splide__arrow--prev">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="6">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="splide__arrow splide__arrow--next">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="6">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Preguntas Frecuentes -->
+    <section>
+
+    </section>
+    <footer>
+        <h4 class="footer-title">
+            Lleva tu negocio <b>a otro nivel</b>
+        </h4>
+        <div class="modulos-cta" id="formulario-agendar">
+            <a href="#" class="btn-agendar">Agenda una Llamada</a>
+        </div>
+    </footer>
+    <!-- <button id="scrollTopBtn" onclick="scrollToTop()"> <img src="images/flecha-hacia-arriba.png"></button> -->
+    <a href="https://api.whatsapp.com/send?phone=51930274447" target="_blank" class="whatsapp-button">
+        <img src="/images/icono-whatsap.png" alt="WhatsApp">
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="js/reviews-carousel.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+</body>
+
+</html>
