@@ -92,7 +92,7 @@ const agregarToast = ({ tipo, titulo, descripcion, autoCierre }) => {
 // ========================================
 // 🔵 INFO: Mostrar cuando empiece a llenar
 // ========================================
-const inputs = form.querySelectorAll('input, select');
+/* const inputs = form.querySelectorAll('input, select');
 
 inputs.forEach(input => {
     input.addEventListener('focus', () => {
@@ -106,7 +106,7 @@ inputs.forEach(input => {
             primeraInteraccion = false;
         }
     });
-});
+}); */
 
 // ========================================
 // 📝 SUBMIT: Validar y enviar formulario
@@ -121,7 +121,7 @@ form.addEventListener("submit", async (e) => {
     const telefono = form.telefono.value.trim();
     const departamento = form.departamento.value;
     const empresa = form.empresa.value.trim();
-    const privacyCheckbox = document.getElementById('privacy');
+    /* const privacyCheckbox = document.getElementById('privacy'); */
 
     // Validación de campos vacíos
     if (!nombre || !apellido || !email || !telefono || !departamento || !empresa) {
@@ -135,7 +135,7 @@ form.addEventListener("submit", async (e) => {
     }
 
     // Validación del checkbox
-    if (!privacyCheckbox.checked) {
+    /* if (!privacyCheckbox.checked) {
         agregarToast({ 
             tipo: 'warning', 
             titulo: 'Advertencia!', 
@@ -143,7 +143,7 @@ form.addEventListener("submit", async (e) => {
             autoCierre: true 
         });
         return;
-    }
+    } */
 
     // Validación de email
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
