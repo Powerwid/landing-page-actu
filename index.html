@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
 
 </head>
 
@@ -23,7 +24,13 @@
     <header>
         <a href="#" class="logo">
             <figure class="logo_img">
+                <img src="images/novitasaludando.png" alt="">
+            </figure>
+            <figure class="logo_img">
                 <img src="images/Frase_Encabezado.webp" alt="Logo" />
+            </figure>
+            <figure class="logo_img">
+                <img src="images/Multiplataforma2.png" alt="">
             </figure>
         </a>
         <script src="js/form.js" defer></script>
@@ -34,15 +41,18 @@
             <div class="hero-grid">
                 <!-- Contenido de presentación -->
                 <div class="hero-content" id="formulario-agendar">
-                    <h1 class="hero-title">Sistema de Planillas</h1>
+                    <h1 class="hero-title">Facturación Electrónica</h1>
+                    <!--    -->
+                    <h1 class="hero-title">+ Control Interno</h1>
                     <p class="hero-description">
-                        El sistema de planillas de Buk te permite automatizar y minimizar errores del pago de
-                        remuneraciones de tu empresa como: haberes mensuales, gratificaciones, liquidación de
-                        beneficios sociales y CTS. Nuestro software de remuneraciones genera archivos que
-                        necesitas como PLAME y AFPnet.
+                        Toma el control total de tu negocio con un sistema que integra <b>facturación electrónica,
+                            gestión
+                            de inventarios y reportes inteligentes.</b> Accede desde cualquier dispositivo y lugar, sin
+                        interrupciones. Innova te brinda el poder de administrar tu empresa de forma <b>ágil, segura y
+                            multiplataforma.</b>
                     </p>
                     <div class="hero-video">
-                        <video controls autoplay muted playsinline poster="video/video.mp4">
+                        <video controls autoplay playsinline poster="video/video.mp4">
                             <source src="video/video.mp4" type="video/mp4">
                             Tu navegador no soporta el elemento de video.
                         </video>
@@ -54,7 +64,9 @@
                     <div class="form-header">
                         <h2 class="form-title">Agenda una llamada</h2>
                         <p class="form-subtitle">
-                            Si quieres descubrir más de nuestras funcionalidades. Completa el formulario
+                            Regístrate y obtén una demostración personalizada con nuestro equipo.
+                            Te mostraremos cómo Innova simplifica la gestión de tu negocio, desde la facturación hasta
+                            el control de inventarios.
                         </p>
                     </div>
 
@@ -82,7 +94,7 @@
                         <input type="text" name="empresa" placeholder="Empresa en la que trabajas*"
                             class="form-input full-width" required />
 
-                       <!--  <div class="form-checkbox">
+                        <!--  <div class="form-checkbox">
                             <input type="checkbox" id="privacy" required />
                             <label for="privacy">
                                 He leído y acepto <a href="#">política de privacidad</a> y
@@ -90,7 +102,7 @@
                             </label>
                         </div> -->
 
-                        <button type="submit" class="form-submit">Continuar</button>
+                        <button type="submit" class="form-submit">Agendar Llamada</button>
                     </form>
                     <!-- Notificación de éxito/error -->
                     <div class="contenedor-toast" id="contenedor-toast">
@@ -187,7 +199,7 @@
 
     <!-- Carrusel de logos dentro de la sección -->
     <section id="clientes">
-        <h2>Miles de usuarios conformes con nuestros sistemas</h2>
+        <h2>+1000 negocios en Perú ya usan nuestro sistema.</h2><img class="ban-peru" src="images/banperu.png" alt="">
         <div class="glide logo-carousel">
             <div class="glide__track" data-glide-el="track">
                 <ul class="glide__slides">
@@ -337,7 +349,7 @@
                 <!-- Beneficio 1 -->
                 <div class="beneficio-card">
                     <p class="beneficio-titulo">
-                        Control total de tu negocio en un sistema multiplataforma
+                        Sistema Multiplataforma
                     </p>
                     <p class="beneficio-descripcion">
                         Gestiona compras, ventas y finanzas desde un solo lugar. Ahorra tiempo y evita errores
@@ -365,7 +377,7 @@
                 <!-- Beneficio 3 -->
                 <div class="beneficio-card">
                     <p class="beneficio-titulo">
-                        Facturación Electrónica Fácil, Rápida y Segura
+                        Facturación Fácil, Rápida y Segura
                     </p>
                     <p class="beneficio-descripcion">
                         Emite comprobantes electrónicos al instante y cumple con SUNAT sin complicaciones.
@@ -573,118 +585,176 @@
         <div class="faq-container">
             <h2 class="faq-title">Preguntas Frecuentes</h2>
 
-            <!-- Pregunta 1 -->
-            <details class="faq-item">
-                <summary>¿Qué es el sistema Innova?</summary>
-                <div class="faq-content">
-                    <div>
-                        Es una plataforma integral que te permite controlar todas las áreas de tu negocio —compras,
-                        ventas,
-                        finanzas, logística y facturación electrónica— desde un solo lugar, de forma ágil y segura
+            <div class="accordion" id="accordionFAQ">
+                <!-- Pregunta 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                            ¿Qué es el sistema Innova?
+                        </button>
+                    </h2>
+                    <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Es una plataforma integral que te permite controlar todas las áreas de tu negocio —compras,
+                            ventas, finanzas, logística y facturación electrónica— desde un solo lugar, de forma ágil y
+                            segura.
+                        </div>
                     </div>
                 </div>
-            </details>
 
-            <!-- Pregunta 2 -->
-            <details class="faq-item">
-                <summary>¿Necesito conocimientos técnicos para usarlo?</summary>
-                <div class="faq-content">
-                    <div>
-                        No. El sistema ha sido diseñado con una interfaz intuitiva y práctica, para que cualquier
-                        usuario
-                        pueda
-                        manejarlo sin complicaciones.
+                <!-- Pregunta 2 -->
+                <!--                 <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            ¿Necesito conocimientos técnicos para usarlo?
+                        </button>
+                    </h2>
+                    <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            No. El sistema ha sido diseñado con una interfaz intuitiva y práctica, para que cualquier
+                            usuario
+                            pueda manejarlo sin complicaciones.
+                        </div>
                     </div>
                 </div>
-            </details>
+ -->
+                <!-- Pregunta 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            ¿El sistema cumple con las normas de SUNAT?
+                        </button>
+                    </h2>
+                    <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Nuestro sistema está 100% homologado y autorizado por SUNAT para la emisión de
+                            comprobantes
+                            electrónicos.
+                        </div>
+                    </div>
+                </div>
 
-            <!-- Pregunta 3 -->
-            <details class="faq-item">
-                <summary>¿El sistema cumple con las normas de SUNAT?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Nuestro sistema está 100% homologado y autorizado por SUNAT para la emisión de comprobantes
-                        electrónicos.
+                <!-- Pregunta 4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            ¿Puedo acceder desde cualquier lugar?
+                        </button>
+                    </h2>
+                    <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Es una plataforma en la nube, lo que te permite acceder desde cualquier dispositivo con
+                            conexión a internet.
+                        </div>
                     </div>
                 </div>
-            </details>
 
-            <!-- Pregunta 4 -->
-            <details class="faq-item">
-                <summary>¿Puedo acceder desde cualquier lugar?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Es una plataforma en la nube, lo que te permite acceder desde cualquier dispositivo con
-                        conexión a internet.
+                <!-- Pregunta 5 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            ¿Puedo emitir boletas y facturas electrónicas?
+                        </button>
+                    </h2>
+                    <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Por supuesto. El sistema te permite emitir, enviar y almacenar tus comprobantes electrónicos
+                            de
+                            forma automática y segura.
+                        </div>
                     </div>
                 </div>
-            </details>
 
-            <!-- Pregunta 5 -->
-            <details class="faq-item">
-                <summary>¿Puedo emitir boletas y facturas electrónicas?</summary>
-                <div class="faq-content">
-                    <div>
-                        Por supuesto. El sistema te permite emitir, enviar y almacenar tus comprobantes electrónicos de
-                        forma automática y segura.
+                <!-- Pregunta 6 -->
+                <!-- <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                            ¿El sistema se adapta al tamaño de mi empresa?
+                        </button>
+                    </h2>
+                    <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Ofrecemos planes flexibles según el número de usuarios, volumen de operaciones y módulos
+                            que
+                            necesites.
+                        </div>
                     </div>
-                </div>
-            </details>
+                </div> -->
 
-            <!-- Pregunta 6 -->
-            <details class="faq-item">
-                <summary>¿El sistema se adapta al tamaño de mi empresa?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Ofrecemos planes flexibles según el número de usuarios, volumen de operaciones y módulos que
-                        necesites.
+                <!-- Pregunta 7 -->
+                <!-- <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                            ¿Puedo importar mi información actual?
+                        </button>
+                    </h2>
+                    <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Nuestro equipo te ayuda con la migración de tus datos desde hojas Excel u otros sistemas
+                            anteriores.
+                        </div>
                     </div>
-                </div>
-            </details>
+                </div> -->
 
-            <!-- Pregunta 7 -->
-            <details class="faq-item">
-                <summary>¿Puedo importar mi información actual?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Nuestro equipo te ayuda con la migración de tus datos desde hojas Excel u otros sistemas
-                        anteriores.
+                <!-- Pregunta 8 -->
+                <!--                 <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8">
+                            ¿Qué pasa si tengo problemas o dudas?
+                        </button>
+                    </h2>
+                    <div id="collapse8" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Contamos con soporte técnico especializado y atención personalizada para ayudarte en todo
+                            momento.
+                        </div>
                     </div>
-                </div>
-            </details>
+                </div> -->
 
-            <!-- Pregunta 8 -->
-            <details class="faq-item">
-                <summary>¿Qué pasa si tengo problemas o dudas?</summary>
-                <div class="faq-content">
-                    <div>
-                        Contamos con soporte técnico especializado y atención personalizada para ayudarte en todo
-                        momento.
+                <!-- Pregunta 9 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9">
+                            ¿Ofrecen capacitación para mi equipo?
+                        </button>
+                    </h2>
+                    <div id="collapse9" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Brindamos sesiones de capacitación para que tu personal pueda aprovechar al máximo todas
+                            las
+                            herramientas del sistema.
+                        </div>
                     </div>
                 </div>
-            </details>
 
-            <!-- Pregunta 9 -->
-            <details class="faq-item">
-                <summary>¿Ofrecen capacitación para mi equipo?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Brindamos sesiones de capacitación para que tu personal pueda aprovechar al máximo todas las
-                        herramientas del sistema.
+                <!-- Pregunta 10 -->
+                <!--                 <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse10" aria-expanded="false" aria-controls="collapse10">
+                            ¿Puedo probar el sistema antes de contratarlo?
+                        </button>
+                    </h2>
+                    <div id="collapse10" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">
+                            Sí. Puedes solicitar una demo gratuita para conocer todas las funciones antes de tomar una
+                            decisión.
+                        </div>
                     </div>
-                </div>
-            </details>
-
-            <!-- Pregunta 10 -->
-            <details class="faq-item">
-                <summary>¿Puedo probar el sistema antes de contratarlo?</summary>
-                <div class="faq-content">
-                    <div>
-                        Sí. Puedes solicitar una demo gratuita para conocer todas las funciones antes de tomar una
-                        decisión.
-                    </div>
-                </div>
-            </details>
+                </div> -->
+            </div>
+            <div class="faq-image-container">
+                <img src="images/nova2.png" alt="Sistema Innova">
+            </div>
         </div>
     </section>
     <!-- Footer -->
@@ -706,6 +776,7 @@
     <script src="js/custom.js"></script>
     <script src="js/reviews-carousel.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
